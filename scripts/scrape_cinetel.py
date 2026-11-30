@@ -78,37 +78,48 @@ def parse_int_it(value: str):
 def extract_rows(page_text: str):
     """
     Il testo della pagina contiene una riga di intestazione seguita da
-    blocchi ripetuti, uno per film, del tipo (verificato su una run reale):
+    blocchi ripetuti, uno per film, del tipo:
 
         1
         OCEANIA (MOANA)
         19/08/2026
         USA
         WALT DISNEY S.M.P. ITALIA
-        € 885.276
-        109.188
+        € 885.276        <- (oppure prima le presenze: l'ordine delle colonne
+        109.188             Incasso/Presenze puo' cambiare, vedi sotto)
         € 5.091.982
         650.830
 
-    cioè: Pos., Titolo, Prima Programmazione (gg/mm/aaaa, oppure "-" se
-    Cinetel non ha la data), Nazione, Distribuzione, Incasso del giorno,
-    Presenze del giorno, Incasso totale dall'uscita, Presenze totali.
+    cioe': Pos., Titolo, Prima Programmazione (gg/mm/aaaa, oppure "-" se
+    Cinetel non ha la data), Nazione, Distribuzione, e poi QUATTRO numeri.
+
+    L'ORDINE dei quattro numeri non e' fisso: in origine era Incasso,
+    Presenze, Incasso al <data>, Presenze al <data>; da fine novembre 2026
+    Cinetel li mostra come Presenze, Incasso, Presenze al <data>, Incasso al
+    <data>. Per non dipendere dall'ordine li riconosco dal simbolo: gli
+    importi hanno il "€", le presenze no. In entrambi i layout il valore
+    "del giorno" viene sempre prima di quello "dall'uscita in sala", quindi
+    il primo importo e' l'incasso del giorno e il secondo l'incasso totale;
+    la prima presenza e' quella del giorno e la seconda quella totale.
     """
+    num = r"(€?[ \t]*[\d.,]+)"
     pattern = re.compile(
         r"^(\d+)\r?\n"                                      # pos
         r"(.+?)\r?\n"                                       # titolo
         r"(\d{2}/\d{2}/\d{4}|[-–—]|N\.?D\.?)\r?\n"          # prima programmazione ("-" se manca la data)
         r"([A-Za-z]{2,4})\r?\n"                             # nazione (codice)
         r"(.+?)\r?\n"                                       # distribuzione
-        r"€\s*([\d.,]+)\r?\n"                               # incasso del giorno
-        r"([\d.,]+)\r?\n"                                   # presenze del giorno
-        r"€\s*([\d.,]+)\r?\n"                               # incasso totale dall'uscita
-        r"([\d.,]+)",                                       # presenze totali dall'uscita
+        + num + r"\r?\n" + num + r"\r?\n" + num + r"\r?\n" + num + r"(?=\r?\n|$)",
         re.MULTILINE,
     )
     rows = []
     for m in pattern.finditer(page_text):
-        pos, titolo, prima_progr, nazione, distribuzione, incasso, presenze, incasso_tot, presenze_tot = m.groups()
+        pos, titolo, prima_progr, nazione, distribuzione = m.groups()[:5]
+        valori = [v.strip() for v in m.groups()[5:]]
+        importi = [v for v in valori if v.startswith("€")]
+        presenze = [v for v in valori if not v.startswith("€")]
+        if len(importi) != 2 or len(presenze) != 2:
+            continue  # non sono 2 importi + 2 presenze: non e' una riga valida
         rows.append(
             {
                 "pos": int(pos),
@@ -116,10 +127,10 @@ def extract_rows(page_text: str):
                 "prima_programmazione": prima_progr.strip(),
                 "nazione": nazione.strip(),
                 "distribuzione": distribuzione.strip(),
-                "incasso_eur": parse_euro(incasso),
-                "presenze": parse_int_it(presenze),
-                "incasso_totale_eur": parse_euro(incasso_tot),
-                "presenze_totale": parse_int_it(presenze_tot),
+                "incasso_eur": parse_euro(importi[0]),
+                "presenze": parse_int_it(presenze[0]),
+                "incasso_totale_eur": parse_euro(importi[1]),
+                "presenze_totale": parse_int_it(presenze[1]),
             }
         )
     return rows
