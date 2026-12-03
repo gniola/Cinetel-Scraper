@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2026-12-02",
+  "scraped_at_utc": "2026-12-03T05:27:24+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+      "prima_programmazione": "19/11/2026",
+      "nazione": "USA",
+      "distribuzione": "NOTORIOUS PICTURES",
+      "incasso_eur": 156867.0,
+      "presenze": 21403,
+      "incasso_totale_eur": 6272369.0,
+      "presenze_totale": 747137
+    },
+    {
+      "pos": 2,
+      "titolo": "SE DOMANI NON TORNO",
+      "prima_programmazione": "05/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "NOTORIOUS PICTURES",
+      "incasso_eur": 111392.0,
+      "presenze": 20351,
+      "incasso_totale_eur": 7715286.0,
+      "presenze_totale": 1179844
+    },
+    {
+      "pos": 3,
+      "titolo": "LA NOTTE DELLE FRAGOLE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 124100.0,
+      "presenze": 18804,
+      "incasso_totale_eur": 1881766.0,
+      "presenze_totale": 256671
+    },
+    {
+      "pos": 4,
+      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+      "prima_programmazione": "12/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 85591.0,
+      "presenze": 12591,
+      "incasso_totale_eur": 5779532.0,
+      "presenze_totale": 745942
+    },
+    {
+      "pos": 5,
+      "titolo": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 68937.0,
+      "presenze": 10064,
+      "incasso_totale_eur": 1262005.0,
+      "presenze_totale": 160113
+    },
+    {
+      "pos": 6,
+      "titolo": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "PLAION PICTURES",
+      "incasso_eur": 71282.0,
+      "presenze": 7866,
+      "incasso_totale_eur": 660822.0,
+      "presenze_totale": 69800
+    },
+    {
+      "pos": 7,
+      "titolo": "HEXE: IL REGNO DELLE STREGHE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 52122.0,
+      "presenze": 7861,
+      "incasso_totale_eur": 1316185.0,
+      "presenze_totale": 172764
+    },
+    {
+      "pos": 8,
+      "titolo": "FJORD",
+      "prima_programmazione": "19/11/2026",
+      "nazione": "DNK",
+      "distribuzione": "BIM DISTRIBUZIONE",
+      "incasso_eur": 22755.0,
+      "presenze": 3763,
+      "incasso_totale_eur": 738346.0,
+      "presenze_totale": 107612
+    },
+    {
+      "pos": 9,
+      "titolo": "BUDDY",
+      "prima_programmazione": "02/12/2026",
+      "nazione": "USA",
+      "distribuzione": "BE WATER FILM",
+      "incasso_eur": 28204.0,
+      "presenze": 3718,
+      "incasso_totale_eur": 28380.0,
+      "presenze_totale": 3752
+    },
+    {
+      "pos": 10,
+      "titolo": "WILD HORSE NINE",
+      "prima_programmazione": "05/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 20587.0,
+      "presenze": 3213,
+      "incasso_totale_eur": 2928172.0,
+      "presenze_totale": 397123
+    }
+  ]
+}
