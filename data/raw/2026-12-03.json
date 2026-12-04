@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2026-12-03",
+  "scraped_at_utc": "2026-12-04T06:14:38+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "SE DOMANI NON TORNO",
+      "prima_programmazione": "05/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "NOTORIOUS PICTURES",
+      "incasso_eur": 82786.0,
+      "presenze": 16318,
+      "incasso_totale_eur": 7798857.0,
+      "presenze_totale": 1196319
+    },
+    {
+      "pos": 2,
+      "titolo": "SUCCEDERA' QUESTA NOTTE",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "COP",
+      "distribuzione": "01 DISTRIBUTION",
+      "incasso_eur": 87221.0,
+      "presenze": 12513,
+      "incasso_totale_eur": 87221.0,
+      "presenze_totale": 12513
+    },
+    {
+      "pos": 3,
+      "titolo": "LA NOTTE DELLE FRAGOLE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 61933.0,
+      "presenze": 8986,
+      "incasso_totale_eur": 1947108.0,
+      "presenze_totale": 266160
+    },
+    {
+      "pos": 4,
+      "titolo": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+      "prima_programmazione": "19/11/2026",
+      "nazione": "USA",
+      "distribuzione": "NOTORIOUS PICTURES",
+      "incasso_eur": 63968.0,
+      "presenze": 7919,
+      "incasso_totale_eur": 6336336.0,
+      "presenze_totale": 755056
+    },
+    {
+      "pos": 5,
+      "titolo": "SHREK – 25TH ANNIVERSARY",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "USA",
+      "distribuzione": "UNIVERSAL",
+      "incasso_eur": 51349.0,
+      "presenze": 6660,
+      "incasso_totale_eur": 51349.0,
+      "presenze_totale": 6660
+    },
+    {
+      "pos": 6,
+      "titolo": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 40893.0,
+      "presenze": 5008,
+      "incasso_totale_eur": 40893.0,
+      "presenze_totale": 5008
+    },
+    {
+      "pos": 7,
+      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+      "prima_programmazione": "12/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 32392.0,
+      "presenze": 4379,
+      "incasso_totale_eur": 5812282.0,
+      "presenze_totale": 750367
+    },
+    {
+      "pos": 8,
+      "titolo": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 30268.0,
+      "presenze": 3980,
+      "incasso_totale_eur": 1292274.0,
+      "presenze_totale": 164093
+    },
+    {
+      "pos": 9,
+      "titolo": "HEXE: IL REGNO DELLE STREGHE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 21138.0,
+      "presenze": 3237,
+      "incasso_totale_eur": 1337867.0,
+      "presenze_totale": 176087
+    },
+    {
+      "pos": 10,
+      "titolo": "BUDDY",
+      "prima_programmazione": "02/12/2026",
+      "nazione": "USA",
+      "distribuzione": "BE WATER FILM",
+      "incasso_eur": 18201.0,
+      "presenze": 2456,
+      "incasso_totale_eur": 46581.0,
+      "presenze_totale": 6208
+    }
+  ]
+}
