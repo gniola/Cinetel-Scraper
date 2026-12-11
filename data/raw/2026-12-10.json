@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2026-12-10",
+  "scraped_at_utc": "2026-12-11T22:16:27+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "SE DOMANI NON TORNO",
+      "prima_programmazione": "05/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "NOTORIOUS PICTURES",
+      "incasso_eur": 94527.0,
+      "presenze": 18771,
+      "incasso_totale_eur": 8297236.0,
+      "presenze_totale": 1280055
+    },
+    {
+      "pos": 2,
+      "titolo": "SUCCEDERA' QUESTA NOTTE",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "COP",
+      "distribuzione": "01 DISTRIBUTION",
+      "incasso_eur": 61552.0,
+      "presenze": 8786,
+      "incasso_totale_eur": 1825678.0,
+      "presenze_totale": 248702
+    },
+    {
+      "pos": 3,
+      "titolo": "LA NOTTE DELLE FRAGOLE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 36550.0,
+      "presenze": 5301,
+      "incasso_totale_eur": 3686725.0,
+      "presenze_totale": 499277
+    },
+    {
+      "pos": 4,
+      "titolo": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+      "prima_programmazione": "19/11/2026",
+      "nazione": "USA",
+      "distribuzione": "NOTORIOUS PICTURES",
+      "incasso_eur": 42422.0,
+      "presenze": 5210,
+      "incasso_totale_eur": 7527848.0,
+      "presenze_totale": 893924
+    },
+    {
+      "pos": 5,
+      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+      "prima_programmazione": "12/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 29406.0,
+      "presenze": 3947,
+      "incasso_totale_eur": 6790218.0,
+      "presenze_totale": 873632
+    },
+    {
+      "pos": 6,
+      "titolo": "EXIT 8",
+      "prima_programmazione": "10/12/2026",
+      "nazione": "JPN",
+      "distribuzione": "ADLER ENTERTAINMENT",
+      "incasso_eur": 28721.0,
+      "presenze": 3925,
+      "incasso_totale_eur": 28721.0,
+      "presenze_totale": 3925
+    },
+    {
+      "pos": 7,
+      "titolo": "PUELLA MAGI MADOKA MAGICA THE MOVIE – IL RISVEGLIO DI WALPURGIS",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "JPN",
+      "distribuzione": "DYNIT",
+      "incasso_eur": 37855.0,
+      "presenze": 3916,
+      "incasso_totale_eur": 38511.0,
+      "presenze_totale": 3991
+    },
+    {
+      "pos": 8,
+      "titolo": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 19566.0,
+      "presenze": 2524,
+      "incasso_totale_eur": 2002910.0,
+      "presenze_totale": 253187
+    },
+    {
+      "pos": 9,
+      "titolo": "HEXE: IL REGNO DELLE STREGHE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 14323.0,
+      "presenze": 2249,
+      "incasso_totale_eur": 2465862.0,
+      "presenze_totale": 324154
+    },
+    {
+      "pos": 10,
+      "titolo": "I SWEAR – È PIÚ FORTE DI ME",
+      "prima_programmazione": "09/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "FANDANGO",
+      "incasso_eur": 14463.0,
+      "presenze": 2216,
+      "incasso_totale_eur": 60752.0,
+      "presenze_totale": 8569
+    }
+  ]
+}
