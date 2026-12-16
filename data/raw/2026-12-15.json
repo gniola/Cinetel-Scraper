@@ -1,39 +1,39 @@
 {
   "data_riferimento": "2026-12-15",
-  "scraped_at_utc": "2026-12-16T01:28:14+00:00",
+  "scraped_at_utc": "2026-12-16T16:14:46+00:00",
   "film": [
     {
       "pos": 1,
+      "titolo": "DUNE - PARTE TRE",
+      "prima_programmazione": "01/08/2027",
+      "nazione": "USA",
+      "distribuzione": "WARNER BROS. ITALIA",
+      "incasso_eur": 313956.0,
+      "presenze": 32989,
+      "incasso_totale_eur": 313988.0,
+      "presenze_totale": 32993
+    },
+    {
+      "pos": 2,
       "titolo": "SE DOMANI NON TORNO",
       "prima_programmazione": "05/11/2026",
       "nazione": "ITA",
       "distribuzione": "NOTORIOUS PICTURES",
-      "incasso_eur": 72806.0,
-      "presenze": 14715,
-      "incasso_totale_eur": 8520136.0,
-      "presenze_totale": 1320704
+      "incasso_eur": 68501.0,
+      "presenze": 13857,
+      "incasso_totale_eur": 8589251.0,
+      "presenze_totale": 1334684
     },
     {
-      "pos": 2,
+      "pos": 3,
       "titolo": "SUCCEDERA' QUESTA NOTTE",
       "prima_programmazione": "03/12/2026",
       "nazione": "COP",
       "distribuzione": "01 DISTRIBUTION",
-      "incasso_eur": 50182.0,
-      "presenze": 7476,
-      "incasso_totale_eur": 2549441.0,
-      "presenze_totale": 345258
-    },
-    {
-      "pos": 3,
-      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
-      "prima_programmazione": "12/11/2026",
-      "nazione": "USA",
-      "distribuzione": "EAGLE PICTURES",
-      "incasso_eur": 38367.0,
-      "presenze": 5798,
-      "incasso_totale_eur": 7203108.0,
-      "presenze_totale": 926016
+      "incasso_eur": 57603.0,
+      "presenze": 8581,
+      "incasso_totale_eur": 2607403.0,
+      "presenze_totale": 353882
     },
     {
       "pos": 4,
@@ -41,76 +41,76 @@
       "prima_programmazione": "19/11/2026",
       "nazione": "USA",
       "distribuzione": "NOTORIOUS PICTURES",
-      "incasso_eur": 37978.0,
-      "presenze": 4670,
-      "incasso_totale_eur": 7931739.0,
-      "presenze_totale": 940272
+      "incasso_eur": 39983.0,
+      "presenze": 5061,
+      "incasso_totale_eur": 7971825.0,
+      "presenze_totale": 945347
     },
     {
       "pos": 5,
-      "titolo": "YOU CAN SEE EVERYTHING",
-      "prima_programmazione": "13/12/2026",
-      "nazione": "USA",
-      "distribuzione": "I WONDER PICTURES",
-      "incasso_eur": 54764.0,
-      "presenze": 4555,
-      "incasso_totale_eur": 415950.0,
-      "presenze_totale": 33002
-    },
-    {
-      "pos": 6,
       "titolo": "LA NOTTE DELLE FRAGOLE",
       "prima_programmazione": "26/11/2026",
       "nazione": "ITA",
       "distribuzione": "MEDUSA FILM",
-      "incasso_eur": 29386.0,
-      "presenze": 4361,
-      "incasso_totale_eur": 4234286.0,
-      "presenze_totale": 573298
+      "incasso_eur": 33651.0,
+      "presenze": 5018,
+      "incasso_totale_eur": 4267986.0,
+      "presenze_totale": 578323
+    },
+    {
+      "pos": 6,
+      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+      "prima_programmazione": "12/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 33349.0,
+      "presenze": 4684,
+      "incasso_totale_eur": 7236566.0,
+      "presenze_totale": 930716
     },
     {
       "pos": 7,
+      "titolo": "YOU CAN SEE EVERYTHING",
+      "prima_programmazione": "13/12/2026",
+      "nazione": "USA",
+      "distribuzione": "I WONDER PICTURES",
+      "incasso_eur": 47103.0,
+      "presenze": 3946,
+      "incasso_totale_eur": 463052.0,
+      "presenze_totale": 36948
+    },
+    {
+      "pos": 8,
       "titolo": "EXIT 8",
       "prima_programmazione": "10/12/2026",
       "nazione": "JPN",
       "distribuzione": "ADLER ENTERTAINMENT",
-      "incasso_eur": 29428.0,
-      "presenze": 3975,
-      "incasso_totale_eur": 292027.0,
-      "presenze_totale": 36902
-    },
-    {
-      "pos": 8,
-      "titolo": "DUNE: PARTE DUE (RE-RELEASE)",
-      "prima_programmazione": "11/12/2026",
-      "nazione": "USA",
-      "distribuzione": "WARNER BROS. ITALIA",
-      "incasso_eur": 25839.0,
-      "presenze": 3426,
-      "incasso_totale_eur": 107446.0,
-      "presenze_totale": 13229
+      "incasso_eur": 28752.0,
+      "presenze": 3930,
+      "incasso_totale_eur": 320779.0,
+      "presenze_totale": 40832
     },
     {
       "pos": 9,
-      "titolo": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-      "prima_programmazione": "26/11/2026",
-      "nazione": "USA",
-      "distribuzione": "EAGLE PICTURES",
-      "incasso_eur": 19376.0,
-      "presenze": 2650,
-      "incasso_totale_eur": 2277204.0,
-      "presenze_totale": 287246
-    },
-    {
-      "pos": 10,
       "titolo": "I SWEAR – È PIÚ FORTE DI ME",
       "prima_programmazione": "09/12/2026",
       "nazione": "GBR",
       "distribuzione": "FANDANGO",
-      "incasso_eur": 16945.0,
-      "presenze": 2585,
-      "incasso_totale_eur": 261720.0,
-      "presenze_totale": 36891
+      "incasso_eur": 18589.0,
+      "presenze": 2762,
+      "incasso_totale_eur": 280582.0,
+      "presenze_totale": 39688
+    },
+    {
+      "pos": 10,
+      "titolo": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 18870.0,
+      "presenze": 2649,
+      "incasso_totale_eur": 2296111.0,
+      "presenze_totale": 289899
     }
   ]
 }
