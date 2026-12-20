@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2026-12-19",
+  "scraped_at_utc": "2026-12-20T11:01:29+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "AVENGERS: DOOMSDAY",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 3500519.0,
+      "presenze": 383936,
+      "incasso_totale_eur": 12389467.0,
+      "presenze_totale": 1386068
+    },
+    {
+      "pos": 2,
+      "titolo": "NELLA GIOIA E NEL DOLORE",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "VISION DISTRIBUTION",
+      "incasso_eur": 597174.0,
+      "presenze": 77917,
+      "incasso_totale_eur": 1098513.0,
+      "presenze_totale": 145109
+    },
+    {
+      "pos": 3,
+      "titolo": "DUNE - PARTE TRE",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "USA",
+      "distribuzione": "WARNER BROS. ITALIA",
+      "incasso_eur": 716872.0,
+      "presenze": 77727,
+      "incasso_totale_eur": 2229716.0,
+      "presenze_totale": 243818
+    },
+    {
+      "pos": 4,
+      "titolo": "SUCCEDERA' QUESTA NOTTE",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "COP",
+      "distribuzione": "01 DISTRIBUTION",
+      "incasso_eur": 106351.0,
+      "presenze": 13737,
+      "incasso_totale_eur": 2848241.0,
+      "presenze_totale": 387181
+    },
+    {
+      "pos": 5,
+      "titolo": "HEXE: IL REGNO DELLE STREGHE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 74754.0,
+      "presenze": 9720,
+      "incasso_totale_eur": 2944997.0,
+      "presenze_totale": 390054
+    },
+    {
+      "pos": 6,
+      "titolo": "LA NOTTE DELLE FRAGOLE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 63831.0,
+      "presenze": 8468,
+      "incasso_totale_eur": 4397799.0,
+      "presenze_totale": 596329
+    },
+    {
+      "pos": 7,
+      "titolo": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "COP",
+      "distribuzione": "LUCKY RED DISTRIBUZIONE",
+      "incasso_eur": 40880.0,
+      "presenze": 5768,
+      "incasso_totale_eur": 62251.0,
+      "presenze_totale": 9076
+    },
+    {
+      "pos": 8,
+      "titolo": "I SWEAR – È PIÚ FORTE DI ME",
+      "prima_programmazione": "09/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "FANDANGO",
+      "incasso_eur": 36167.0,
+      "presenze": 4961,
+      "incasso_totale_eur": 351419.0,
+      "presenze_totale": 50068
+    },
+    {
+      "pos": 9,
+      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+      "prima_programmazione": "12/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 38974.0,
+      "presenze": 4873,
+      "incasso_totale_eur": 7329821.0,
+      "presenze_totale": 944751
+    },
+    {
+      "pos": 10,
+      "titolo": "EXIT 8",
+      "prima_programmazione": "10/12/2026",
+      "nazione": "JPN",
+      "distribuzione": "ADLER ENTERTAINMENT",
+      "incasso_eur": 25592.0,
+      "presenze": 2956,
+      "incasso_totale_eur": 371691.0,
+      "presenze_totale": 47072
+    }
+  ]
+}
