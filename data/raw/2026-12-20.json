@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2026-12-20",
+  "scraped_at_utc": "2026-12-21T08:16:21+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "AVENGERS: DOOMSDAY",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 3445692.0,
+      "presenze": 379913,
+      "incasso_totale_eur": 15925870.0,
+      "presenze_totale": 1775708
+    },
+    {
+      "pos": 2,
+      "titolo": "NELLA GIOIA E NEL DOLORE",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "VISION DISTRIBUTION",
+      "incasso_eur": 772909.0,
+      "presenze": 102604,
+      "incasso_totale_eur": 1880725.0,
+      "presenze_totale": 248921
+    },
+    {
+      "pos": 3,
+      "titolo": "DUNE - PARTE TRE",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "USA",
+      "distribuzione": "WARNER BROS. ITALIA",
+      "incasso_eur": 821830.0,
+      "presenze": 90934,
+      "incasso_totale_eur": 3074509.0,
+      "presenze_totale": 337086
+    },
+    {
+      "pos": 4,
+      "titolo": "SUCCEDERA' QUESTA NOTTE",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "COP",
+      "distribuzione": "01 DISTRIBUTION",
+      "incasso_eur": 135972.0,
+      "presenze": 18000,
+      "incasso_totale_eur": 2984655.0,
+      "presenze_totale": 405247
+    },
+    {
+      "pos": 5,
+      "titolo": "HEXE: IL REGNO DELLE STREGHE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 122959.0,
+      "presenze": 15882,
+      "incasso_totale_eur": 3069715.0,
+      "presenze_totale": 406181
+    },
+    {
+      "pos": 6,
+      "titolo": "LA NOTTE DELLE FRAGOLE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 81665.0,
+      "presenze": 11218,
+      "incasso_totale_eur": 4481050.0,
+      "presenze_totale": 607733
+    },
+    {
+      "pos": 7,
+      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+      "prima_programmazione": "12/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 56442.0,
+      "presenze": 7247,
+      "incasso_totale_eur": 7387986.0,
+      "presenze_totale": 952211
+    },
+    {
+      "pos": 8,
+      "titolo": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "COP",
+      "distribuzione": "LUCKY RED DISTRIBUZIONE",
+      "incasso_eur": 50549.0,
+      "presenze": 7144,
+      "incasso_totale_eur": 113087.0,
+      "presenze_totale": 16267
+    },
+    {
+      "pos": 9,
+      "titolo": "I SWEAR – È PIÚ FORTE DI ME",
+      "prima_programmazione": "09/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "FANDANGO",
+      "incasso_eur": 47114.0,
+      "presenze": 6546,
+      "incasso_totale_eur": 398755.0,
+      "presenze_totale": 56653
+    },
+    {
+      "pos": 10,
+      "titolo": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "KOR",
+      "distribuzione": "NEXO DIGITAL S.R.L.",
+      "incasso_eur": 22199.0,
+      "presenze": 3099,
+      "incasso_totale_eur": 416966.0,
+      "presenze_totale": 54434
+    }
+  ]
+}
