@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2026-12-22",
+  "scraped_at_utc": "2026-12-23T12:37:13+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "AVENGERS: DOOMSDAY",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 1291405.0,
+      "presenze": 148647,
+      "incasso_totale_eur": 18603669.0,
+      "presenze_totale": 2081315
+    },
+    {
+      "pos": 2,
+      "titolo": "DUNE - PARTE TRE",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "USA",
+      "distribuzione": "WARNER BROS. ITALIA",
+      "incasso_eur": 365096.0,
+      "presenze": 41854,
+      "incasso_totale_eur": 3814328.0,
+      "presenze_totale": 421249
+    },
+    {
+      "pos": 3,
+      "titolo": "NELLA GIOIA E NEL DOLORE",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "VISION DISTRIBUTION",
+      "incasso_eur": 205338.0,
+      "presenze": 28492,
+      "incasso_totale_eur": 2287739.0,
+      "presenze_totale": 305284
+    },
+    {
+      "pos": 4,
+      "titolo": "SE DOMANI NON TORNO",
+      "prima_programmazione": "05/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "NOTORIOUS PICTURES",
+      "incasso_eur": 62030.0,
+      "presenze": 12949,
+      "incasso_totale_eur": 8919735.0,
+      "presenze_totale": 1402429
+    },
+    {
+      "pos": 5,
+      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+      "prima_programmazione": "12/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 35709.0,
+      "presenze": 6419,
+      "incasso_totale_eur": 7450536.0,
+      "presenze_totale": 963116
+    },
+    {
+      "pos": 6,
+      "titolo": "SUCCEDERA' QUESTA NOTTE",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "COP",
+      "distribuzione": "01 DISTRIBUTION",
+      "incasso_eur": 25708.0,
+      "presenze": 3651,
+      "incasso_totale_eur": 3037398.0,
+      "presenze_totale": 412812
+    },
+    {
+      "pos": 7,
+      "titolo": "DIO RIDE",
+      "prima_programmazione": "29/10/2026",
+      "nazione": "ITA",
+      "distribuzione": "PIPER FILM",
+      "incasso_eur": 14900.0,
+      "presenze": 3252,
+      "incasso_totale_eur": 4960369.0,
+      "presenze_totale": 714671
+    },
+    {
+      "pos": 8,
+      "titolo": "HEXE: IL REGNO DELLE STREGHE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 20383.0,
+      "presenze": 3115,
+      "incasso_totale_eur": 3108743.0,
+      "presenze_totale": 412296
+    },
+    {
+      "pos": 9,
+      "titolo": "LA NOTTE DELLE FRAGOLE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 18266.0,
+      "presenze": 2631,
+      "incasso_totale_eur": 4514617.0,
+      "presenze_totale": 612468
+    },
+    {
+      "pos": 10,
+      "titolo": "IL GATTO COL CAPPELLO (THE CAT IN THE HAT)",
+      "prima_programmazione": "05/11/2026",
+      "nazione": "GBR",
+      "distribuzione": "WARNER BROS. ITALIA",
+      "incasso_eur": 10733.0,
+      "presenze": 2452,
+      "incasso_totale_eur": 2389605.0,
+      "presenze_totale": 331075
+    }
+  ]
+}
