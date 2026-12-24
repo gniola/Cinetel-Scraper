@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2026-12-23",
+  "scraped_at_utc": "2026-12-24T12:43:52+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "AVENGERS: DOOMSDAY",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 1605047.0,
+      "presenze": 187342,
+      "incasso_totale_eur": 20261734.0,
+      "presenze_totale": 2273727
+    },
+    {
+      "pos": 2,
+      "titolo": "DUNE - PARTE TRE",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "USA",
+      "distribuzione": "WARNER BROS. ITALIA",
+      "incasso_eur": 435462.0,
+      "presenze": 51359,
+      "incasso_totale_eur": 4263167.0,
+      "presenze_totale": 473946
+    },
+    {
+      "pos": 3,
+      "titolo": "NELLA GIOIA E NEL DOLORE",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "VISION DISTRIBUTION",
+      "incasso_eur": 209915.0,
+      "presenze": 29824,
+      "incasso_totale_eur": 2501694.0,
+      "presenze_totale": 335604
+    },
+    {
+      "pos": 4,
+      "titolo": "HEXE: IL REGNO DELLE STREGHE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 36198.0,
+      "presenze": 5098,
+      "incasso_totale_eur": 3145294.0,
+      "presenze_totale": 417438
+    },
+    {
+      "pos": 5,
+      "titolo": "SUCCEDERA' QUESTA NOTTE",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "COP",
+      "distribuzione": "01 DISTRIBUTION",
+      "incasso_eur": 30004.0,
+      "presenze": 4420,
+      "incasso_totale_eur": 3068716.0,
+      "presenze_totale": 417434
+    },
+    {
+      "pos": 6,
+      "titolo": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+      "prima_programmazione": "12/11/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 27307.0,
+      "presenze": 4122,
+      "incasso_totale_eur": 7479611.0,
+      "presenze_totale": 967422
+    },
+    {
+      "pos": 7,
+      "titolo": "LA NOTTE DELLE FRAGOLE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 22114.0,
+      "presenze": 3094,
+      "incasso_totale_eur": 4537101.0,
+      "presenze_totale": 615600
+    },
+    {
+      "pos": 8,
+      "titolo": "I SWEAR – È PIÚ FORTE DI ME",
+      "prima_programmazione": "09/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "FANDANGO",
+      "incasso_eur": 14146.0,
+      "presenze": 2213,
+      "incasso_totale_eur": 437805.0,
+      "presenze_totale": 62832
+    },
+    {
+      "pos": 9,
+      "titolo": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+      "prima_programmazione": "19/11/2026",
+      "nazione": "USA",
+      "distribuzione": "NOTORIOUS PICTURES",
+      "incasso_eur": 15021.0,
+      "presenze": 2139,
+      "incasso_totale_eur": 8079969.0,
+      "presenze_totale": 959157
+    },
+    {
+      "pos": 10,
+      "titolo": "EXIT 8",
+      "prima_programmazione": "10/12/2026",
+      "nazione": "JPN",
+      "distribuzione": "ADLER ENTERTAINMENT",
+      "incasso_eur": 14472.0,
+      "presenze": 1962,
+      "incasso_totale_eur": 421020.0,
+      "presenze_totale": 53327
+    }
+  ]
+}
