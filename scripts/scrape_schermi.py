@@ -2,13 +2,15 @@
 """
 Numero di schermi per film, da ComingSoon (https://www.comingsoon.it/cinema/boxoffice/).
 
-Cinetel non pubblica gli schermi nella homepage, ComingSoon sì: la sua
-classifica è WEEKEND (es. "dal 8 al 11 ottobre 2026", cioè giovedì-domenica,
+Cinetel non pubblica gli schermi nella homepage, ComingSoon si': la sua
+classifica e' WEEKEND (es. "dal 8 al 11 ottobre 2026", cioe' giovedi'-domenica,
 la stessa finestra del nostro report) e per ogni film riporta
 "Settimane", "Distribuzione", "Inc. weekend", "Schermi" e "Inc. totale".
 
 Cosa fa questo modulo:
-  - scarica la pagina (HTTP semplice, niente browser) e la converte in testo;
+  - scarica la pagina: prima con una richiesta HTTP semplice e, se il sito
+    la rifiuta (es. blocco anti-bot sugli IP dei server GitHub) o risponde
+    con una pagina senza dati, con un browser vero (Playwright);
   - estrae le righe usando le ETICHETTE ("Settimane:", "Schermi:" ...) e non
     le classi CSS, che possono cambiare;
   - salva tutto in data/comingsoon_schermi.csv, una riga per film per
@@ -17,7 +19,7 @@ Cosa fa questo modulo:
     Cinetel, in maiuscolo) a quelli di ComingSoon.
 
 Se la pagina non si legge o cambia struttura, NON blocca nulla: il report
-mostra semplicemente "n.d." negli schermi.
+mostra "n.d." negli schermi e, in fondo all'email, scrive il MOTIVO.
 
 Uso da riga di comando (lo fa il workflow giornaliero):
     python scripts/scrape_schermi.py
@@ -29,13 +31,18 @@ import re
 import sys
 import unicodedata
 import urllib.request
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
 URL = "https://www.comingsoon.it/cinema/boxoffice/"
 ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "data" / "comingsoon_schermi.csv"
+
+USER_AGENT = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+)
 
 FIELDS = [
     "weekend_start",
@@ -57,18 +64,57 @@ MESI = {
 
 # ---------------------------------------------------------------- download
 
-def fetch_html() -> str:
+def _fetch_html_http() -> str:
     req = urllib.request.Request(
         URL,
         headers={
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-                          "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+            "User-Agent": USER_AGENT,
+            "Accept": "text/html,application/xhtml+xml",
             "Accept-Language": "it-IT,it;q=0.9",
         },
     )
     with urllib.request.urlopen(req, timeout=30) as resp:
-        raw = resp.read()
-    return raw.decode("utf-8", errors="replace")
+        return resp.read().decode("utf-8", errors="replace")
+
+
+def _fetch_html_browser() -> str:
+    """Browser vero (Playwright): serve se il sito blocca le richieste semplici."""
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        try:
+            page = browser.new_page(user_agent=USER_AGENT, locale="it-IT")
+            page.goto(URL, wait_until="domcontentloaded", timeout=60000)
+            try:
+                page.wait_for_selector("text=Schermi", timeout=30000)
+            except Exception:
+                pass  # leggo comunque quello che c'e'
+            page.wait_for_timeout(2000)
+            return page.content()
+        finally:
+            browser.close()
+
+
+def fetch_html() -> str:
+    """HTTP semplice; se fallisce o la pagina non contiene 'Schermi' (blocco,
+    pagina di verifica...) riprova con il browser."""
+    errori = []
+    try:
+        html = _fetch_html_http()
+        if "Schermi" in html:
+            return html
+        errori.append("HTTP: la pagina non contiene i dati (blocco o pagina di verifica?)")
+    except Exception as e:
+        errori.append(f"HTTP: {e}")
+    try:
+        html = _fetch_html_browser()
+        if "Schermi" in html:
+            return html
+        errori.append("browser: la pagina non contiene i dati")
+    except Exception as e:
+        errori.append(f"browser: {e}")
+    raise RuntimeError("; ".join(errori))
 
 
 class _TextExtractor(HTMLParser):
@@ -124,9 +170,10 @@ def parse_int_it(s):
 
 
 def parse_weekend_dates(flat: str):
-    """'dal 8 al 11 ottobre 2026' -> (date(2026,10,8), date(2026,10,11))."""
+    """'dal 8 al 11 ottobre 2026' -> (date(2026,10,8), date(2026,10,11)).
+    Accetta anche 'dal 4 all'8 dicembre 2026' e 'dal 31 dicembre al 3 gennaio 2027'."""
     m = re.search(
-        r"dal\s+(\d{1,2})(?:\s+([A-Za-zàè]+))?\s+al\s+(\d{1,2})\s+([A-Za-zàè]+)\s+(\d{4})",
+        r"dal\s+(\d{1,2})(?:\s+([A-Za-zàè]+))?\s+(?:al|all['’])\s*(\d{1,2})\s+([A-Za-zàè]+)\s+(\d{4})",
         flat,
         re.IGNORECASE,
     )
@@ -145,7 +192,7 @@ def parse_weekend_dates(flat: str):
         else:
             m1 = mese2_n
             y1 = anno
-            if int(d1) > int(d2):  # es. "dal 30 al 2": il mese iniziale è il precedente
+            if int(d1) > int(d2):  # es. "dal 30 al 2": il mese iniziale e' il precedente
                 m1 = mese2_n - 1 or 12
                 y1 = anno if mese2_n > 1 else anno - 1
         start = date(y1, m1, int(d1))
@@ -205,13 +252,16 @@ def extract_rows(flat: str):
 
 
 def scrape():
-    """Ritorna (weekend_start, weekend_end, righe) oppure solleva ValueError."""
+    """Ritorna (weekend_start, weekend_end, righe). Solleva un'eccezione con
+    un messaggio chiaro se qualcosa non va (scrittura leggibile nell'email)."""
     flat = html_to_flat_text(fetch_html())
     dates = parse_weekend_dates(flat)
+    if not dates:
+        raise ValueError('pagina scaricata ma non trovo il periodo ("dal X al Y mese anno")')
     rows = extract_rows(flat)
-    if not dates or not rows:
-        raise ValueError("pagina ComingSoon non riconosciuta (date o righe non trovate)")
-    # sanity: l'incasso del weekend non può superare il totale
+    if not rows:
+        raise ValueError("pagina scaricata ma non trovo nessuna riga con Settimane/Distribuzione/Schermi")
+    # sanity: l'incasso del weekend non puo' superare il totale
     rows = [
         r for r in rows
         if r["schermi"] is not None
@@ -219,7 +269,7 @@ def scrape():
                  and r["incasso_weekend_eur"] > r["incasso_totale_eur"])
     ]
     if not rows:
-        raise ValueError("nessuna riga valida dopo i controlli")
+        raise ValueError("nessuna riga valida dopo i controlli di coerenza")
     return dates[0], dates[1], rows
 
 
@@ -268,20 +318,34 @@ def save_rows(weekend_start, weekend_end, rows):
     return len(new_rows)
 
 
-def rows_for_weekend(weekend_end: date, stored_rows, live=None):
-    """Righe ComingSoon per il weekend che finisce a weekend_end.
-    'live' = (start, end, rows) appena scaricato: se coincide col weekend
-    richiesto ha la precedenza sul salvato."""
+def same_weekend(start: date, end: date, report_start: date, report_end: date) -> bool:
+    """Il weekend di ComingSoon e' quello del report? Tolleranza di 1 giorno
+    sulla fine O sull'inizio (es. weekend lunghi con festivo il lunedi')."""
+    return abs((end - report_end).days) <= 1 or abs((start - report_start).days) <= 1
+
+
+def rows_for_weekend(weekend_end, stored_rows, live=None):
+    """Righe ComingSoon per il weekend (gio-dom) che finisce a weekend_end.
+    'live' = (start, end, rows) appena scaricato: se e' lo stesso weekend ha
+    la precedenza sul salvato. Tolleranza di 1 giorno su inizio/fine."""
+    if isinstance(weekend_end, datetime):
+        weekend_end = weekend_end.date()
+    report_start = weekend_end - timedelta(days=3)
     out = {}
     for r in stored_rows:
-        if r["weekend_end"] == weekend_end.isoformat():
+        try:
+            s = date.fromisoformat(r["weekend_start"])
+            e = date.fromisoformat(r["weekend_end"])
+        except (ValueError, KeyError):
+            continue
+        if same_weekend(s, e, report_start, weekend_end):
             out[r["titolo_cs"]] = {
                 "titolo_cs": r["titolo_cs"],
                 "distribuzione": r["distribuzione"],
                 "incasso_weekend_eur": float(r["incasso_weekend_eur"]) if r["incasso_weekend_eur"] else None,
-                "schermi": int(r["schermi"]) if r["schermi"] else None,
+                "schermi": int(float(r["schermi"])) if r["schermi"] else None,
             }
-    if live and live[1] == weekend_end:
+    if live and same_weekend(live[0], live[1], report_start, weekend_end):
         for r in live[2]:
             out[r["titolo_cs"]] = r
     return list(out.values())
@@ -304,7 +368,7 @@ def _tokens(s):
 def match_schermi(titolo_cinetel, distribuzione, incasso_weekend, cs_rows):
     """Trova la riga ComingSoon del film Cinetel, oppure None.
     1) titolo normalizzato uguale / contenuto / molto simile;
-    2) in alternativa: stesso incasso weekend (±3%) e distributore compatibile."""
+    2) in alternativa: stesso incasso weekend (+-3%) e distributore compatibile."""
     nt = norm_title(titolo_cinetel)
     best, best_score = None, 0.0
     for r in cs_rows:
