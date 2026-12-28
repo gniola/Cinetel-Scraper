@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2026-12-27",
+  "scraped_at_utc": "2026-12-28T08:16:16+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "BENTORNATI AL SUD",
+      "prima_programmazione": "25/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 2613911.0,
+      "presenze": 327988,
+      "incasso_totale_eur": 7731168.0,
+      "presenze_totale": 955802
+    },
+    {
+      "pos": 2,
+      "titolo": "AVENGERS: DOOMSDAY",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 1578440.0,
+      "presenze": 171338,
+      "incasso_totale_eur": 24749570.0,
+      "presenze_totale": 2754409
+    },
+    {
+      "pos": 3,
+      "titolo": "JUMANJI: OPEN WORLD",
+      "prima_programmazione": "25/12/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 1164559.0,
+      "presenze": 139004,
+      "incasso_totale_eur": 3316740.0,
+      "presenze_totale": 390542
+    },
+    {
+      "pos": 4,
+      "titolo": "SALUTE!",
+      "prima_programmazione": "25/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "PIPER FILM",
+      "incasso_eur": 936745.0,
+      "presenze": 123096,
+      "incasso_totale_eur": 2595789.0,
+      "presenze_totale": 334752
+    },
+    {
+      "pos": 5,
+      "titolo": "NELLA GIOIA E NEL DOLORE",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "VISION DISTRIBUTION",
+      "incasso_eur": 784614.0,
+      "presenze": 100677,
+      "incasso_totale_eur": 4404803.0,
+      "presenze_totale": 577421
+    },
+    {
+      "pos": 6,
+      "titolo": "DUNE - PARTE TRE",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "USA",
+      "distribuzione": "WARNER BROS. ITALIA",
+      "incasso_eur": 612305.0,
+      "presenze": 67439,
+      "incasso_totale_eur": 5927362.0,
+      "presenze_totale": 653926
+    },
+    {
+      "pos": 7,
+      "titolo": "HEXE: IL REGNO DELLE STREGHE",
+      "prima_programmazione": "26/11/2026",
+      "nazione": "USA",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 117542.0,
+      "presenze": 14981,
+      "incasso_totale_eur": 3428523.0,
+      "presenze_totale": 453326
+    },
+    {
+      "pos": 8,
+      "titolo": "SUCCEDERA' QUESTA NOTTE",
+      "prima_programmazione": "03/12/2026",
+      "nazione": "COP",
+      "distribuzione": "01 DISTRIBUTION",
+      "incasso_eur": 79744.0,
+      "presenze": 10204,
+      "incasso_totale_eur": 3278406.0,
+      "presenze_totale": 444019
+    },
+    {
+      "pos": 9,
+      "titolo": "I SWEAR – È PIÚ FORTE DI ME",
+      "prima_programmazione": "09/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "FANDANGO",
+      "incasso_eur": 47251.0,
+      "presenze": 6548,
+      "incasso_totale_eur": 553255.0,
+      "presenze_totale": 78486
+    },
+    {
+      "pos": 10,
+      "titolo": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "COP",
+      "distribuzione": "LUCKY RED DISTRIBUZIONE",
+      "incasso_eur": 40465.0,
+      "presenze": 5686,
+      "incasso_totale_eur": 260378.0,
+      "presenze_totale": 37472
+    }
+  ]
+}
