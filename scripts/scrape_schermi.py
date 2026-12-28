@@ -212,21 +212,26 @@ def _dedupe_title(t: str) -> str:
 
 
 TAIL = re.compile(
-    r"Settimane:\s*(\d+)\s+Distribuzione:\s*(.+?)\s+"
-    r"Inc\.\s*weekend:\s*(€?\s*[\d.,]+|\S+)\s+"
-    r"Schermi:\s*([\d.]+|\S+)\s+"
-    r"Inc\.\s*totale:\s*(€?\s*[\d.,]+|\S+)",
+    r"Settimane:\s*(\d+)\s+(Distribuzione:.+?Inc\.\s*totale:\s*(?:€\s*)?[\d.,]+)",
     re.IGNORECASE,
 )
+LABELS = r"(?:Inc\.\s*weekend|Spett\.\s*weekend|Schermi|Spett\.\s*totale|Inc\.\s*totale)"
+
+
+def _field(body, label):
+    m = re.search(label + r":\s*(€?\s*[\d.,]+)", body, re.IGNORECASE)
+    return m.group(1) if m else None
 
 
 def extract_rows(flat: str):
+    """Ogni riga ha: titolo (ripetuto), 'Settimane:', 'Distribuzione:', poi
+    (nell'ordine che il sito usa oggi) 'Spett. Weekend', 'Schermi',
+    'Spett. Totale', 'Inc. Totale'. In passato c'era 'Inc. weekend': i campi
+    vengono cercati per etichetta, quindi l'ordine e le assenze non contano."""
     rows = []
     prev_end = 0
     first_tail = TAIL.search(flat)
     if first_tail:
-        # il blocco prima della prima riga contiene intestazioni della pagina:
-        # tengo solo l'ultimo pezzo, dove sta "1 <titolo>".
         prev_end = max(0, first_tail.start() - 160)
     for i, m in enumerate(TAIL.finditer(flat)):
         head = flat[prev_end:m.start()].strip()
@@ -239,13 +244,15 @@ def extract_rows(flat: str):
         title = _dedupe_title(title)
         if not title:
             continue
+        body = m.group(2)
+        dm = re.match(r"Distribuzione:\s*(.+?)\s+" + LABELS + r":", body, re.IGNORECASE)
         rows.append(
             {
                 "titolo_cs": title,
-                "distribuzione": m.group(2).strip(),
-                "incasso_weekend_eur": parse_euro(m.group(3)),
-                "schermi": parse_int_it(m.group(4)),
-                "incasso_totale_eur": parse_euro(m.group(5)),
+                "distribuzione": dm.group(1).strip() if dm else "",
+                "incasso_weekend_eur": parse_euro(_field(body, r"Inc\.\s*weekend")),
+                "schermi": parse_int_it(_field(body, "Schermi")),
+                "incasso_totale_eur": parse_euro(_field(body, r"Inc\.\s*totale")),
             }
         )
     return rows
