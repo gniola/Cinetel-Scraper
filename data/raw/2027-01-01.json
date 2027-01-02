@@ -1,0 +1,116 @@
+{
+  "data_riferimento": "2027-01-01",
+  "scraped_at_utc": "2027-01-02T12:32:51+00:00",
+  "film": [
+    {
+      "pos": 1,
+      "titolo": "BENTORNATI AL SUD",
+      "prima_programmazione": "25/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "MEDUSA FILM",
+      "incasso_eur": 1937217.0,
+      "presenze": 237085,
+      "incasso_totale_eur": 13844549.0,
+      "presenze_totale": 1728912
+    },
+    {
+      "pos": 2,
+      "titolo": "SALUTE!",
+      "prima_programmazione": "25/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "PIPER FILM",
+      "incasso_eur": 848593.0,
+      "presenze": 110475,
+      "incasso_totale_eur": 5115487.0,
+      "presenze_totale": 671951
+    },
+    {
+      "pos": 3,
+      "titolo": "JUMANJI: OPEN WORLD",
+      "prima_programmazione": "25/12/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 751240.0,
+      "presenze": 87542,
+      "incasso_totale_eur": 6238381.0,
+      "presenze_totale": 746951
+    },
+    {
+      "pos": 4,
+      "titolo": "WERWULF",
+      "prima_programmazione": "01/01/2027",
+      "nazione": "GBR",
+      "distribuzione": "UNIVERSAL",
+      "incasso_eur": 512561.0,
+      "presenze": 57651,
+      "incasso_totale_eur": 512572.0,
+      "presenze_totale": 57652
+    },
+    {
+      "pos": 5,
+      "titolo": "AVENGERS: DOOMSDAY",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "GBR",
+      "distribuzione": "WALT DISNEY S.M.P. ITALIA",
+      "incasso_eur": 532428.0,
+      "presenze": 55276,
+      "incasso_totale_eur": 27952809.0,
+      "presenze_totale": 3109690
+    },
+    {
+      "pos": 6,
+      "titolo": "NELLA GIOIA E NEL DOLORE",
+      "prima_programmazione": "17/12/2026",
+      "nazione": "ITA",
+      "distribuzione": "VISION DISTRIBUTION",
+      "incasso_eur": 401204.0,
+      "presenze": 50311,
+      "incasso_totale_eur": 6023524.0,
+      "presenze_totale": 790585
+    },
+    {
+      "pos": 7,
+      "titolo": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+      "prima_programmazione": "01/01/2027",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 353409.0,
+      "presenze": 43750,
+      "incasso_totale_eur": 419917.0,
+      "presenze_totale": 51876
+    },
+    {
+      "pos": 8,
+      "titolo": "ROCKY SONO IO",
+      "prima_programmazione": "31/12/2026",
+      "nazione": "USA",
+      "distribuzione": "EAGLE PICTURES",
+      "incasso_eur": 354836.0,
+      "presenze": 41888,
+      "incasso_totale_eur": 493940.0,
+      "presenze_totale": 58182
+    },
+    {
+      "pos": 9,
+      "titolo": "DUNE - PARTE TRE",
+      "prima_programmazione": "16/12/2026",
+      "nazione": "USA",
+      "distribuzione": "WARNER BROS. ITALIA",
+      "incasso_eur": 284637.0,
+      "presenze": 29627,
+      "incasso_totale_eur": 7630235.0,
+      "presenze_totale": 843053
+    },
+    {
+      "pos": 10,
+      "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+      "prima_programmazione": "01/01/2027",
+      "nazione": "USA",
+      "distribuzione": "I WONDER PICTURES",
+      "incasso_eur": 112099.0,
+      "presenze": 14866,
+      "incasso_totale_eur": 174688.0,
+      "presenze_totale": 23131
+    }
+  ]
+}
